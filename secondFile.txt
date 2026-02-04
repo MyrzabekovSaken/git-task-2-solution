@@ -8,3 +8,5 @@ secondFile text 7
 secondFile text 8
 secondFile text 9 update git_1
 secondFile text 10 update git_1
+secondFile text 9 update
+secondFile text 10 update
