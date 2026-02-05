@@ -3,8 +3,8 @@ text 2 modified
 text 3 folder-1	
 text 4 folder-1
 text 5
-text 6
-text 7
+text 6 folder-1 p-20
+text 7 folder-1 p-20
 text 8
 text 9 modified
 text 10 modified
